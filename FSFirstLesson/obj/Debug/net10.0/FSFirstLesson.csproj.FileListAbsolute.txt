@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\bin\Debug\net10.0\FSFirstLesson.exe
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\bin\Debug\net10.0\FSFirstLesson.deps.json
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\bin\Debug\net10.0\FSFirstLesson.runtimeconfig.json
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\bin\Debug\net10.0\FSFirstLesson.dll
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\bin\Debug\net10.0\FSFirstLesson.pdb
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.AssemblyInfo.cs
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.dll
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\refint\FSFirstLesson.dll
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.pdb
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\FSFirstLesson.genruntimeconfig.cache
+C:\Users\User\Desktop\FSFirstLesson\FSFirstLesson\obj\Debug\net10.0\ref\FSFirstLesson.dll
